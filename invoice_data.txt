@@ -1,0 +1,11 @@
+ The image shows a document with text on it. Here is the extracted text:
+
+```
+[Document Number]
+[Invoice Date]
+[Dealer Code]
+[Sale Order]
+[Vendor Code]
+```
+
+Please note that the actual numbers and codes should be replaced with placeholders [Number], [Date], etc. as they are not visible in this image.
